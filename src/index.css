@@ -676,6 +676,43 @@ body {
 .stat-value.positive { color: var(--success); }
 .stat-value.negative { color: var(--danger); }
 
+/* ─── Footer ────────────────────────────────────────────────── */
+.app-footer {
+  margin-top: 3rem;
+  padding: 1.25rem 2rem;
+  border-top: 1px solid var(--border-light);
+}
+
+.footer-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.9rem 1.1rem;
+  background: rgba(245, 158, 11, 0.06);
+  border: 1px solid rgba(245, 158, 11, 0.2);
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.footer-disclaimer strong {
+  color: var(--text-soft);
+}
+
+.footer-disclaimer-icon {
+  flex-shrink: 0;
+  font-size: 0.9rem;
+  margin-top: 0.05rem;
+}
+
+@media (max-width: 768px) {
+  .app-footer {
+    padding: 1rem;
+    margin-top: 2rem;
+  }
+}
+
 /* ─── Animations ────────────────────────────────────────────── */
 @keyframes pulse-dot {
   0%, 100% { opacity: 1; transform: scale(1); }

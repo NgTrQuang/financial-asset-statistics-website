@@ -139,6 +139,17 @@ function App() {
           </>
         )}
       </main>
+
+      <footer className="app-footer">
+        <p className="footer-disclaimer">
+          <span className="footer-disclaimer-icon">⚠️</span>
+          <span>
+            <strong>Miễn trừ trách nhiệm:</strong> Ứng dụng này được xây dựng vì mục đích <strong>học tập và nghiên cứu công nghệ</strong>.
+            Tất cả dữ liệu giá, biểu đồ và thống kê <strong>không phải lời khuyên đầu tư tài chính</strong> dưới bất kỳ hình thức nào.
+            Mọi quyết định đầu tư đều hoàn toàn thuộc trách nhiệm của người dùng.
+          </span>
+        </p>
+      </footer>
     </div>
   )
 }
